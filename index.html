@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-br" data-theme="black">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="shortcut icon" href="./GOWRG_Logo_Transparent.png" type="image/x-icon">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+  <title>Kratos</title>
+</head>
+<body>
+  <nav>
+    <img 
+      src="./GOWRG_Logo_Transparent.png" 
+      alt="Logo de God of War Ragnarök"
+    >
+    <button class="button_tema" id="theme-toggle" aria-label="Alternar tema">
+      <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sun preview-icon"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+    </button>
+  </nav>
+  <section>
+    <div class="titulo_topo">
+      <p class="titulo">Kratos</p>
+      <p class="subtitulo">O fantasma de esparta</p>
+    </div>
+
+    <img
+      class="wallpaper"
+      src="./wallpapersden.com_god-of-war-ragnaroek-4k-gaming-poster_3840x2160.jpg"
+      alt="Kratos e Atreus em God of War Ragnarök"
+    >
+
+    <p class="info_biography">
+      Kratos é um guerreiro espartano cuja vida foi marcada pela violência, pela perda e pela busca por redenção. Após fazer um pacto com Ares, o Deus da Guerra, acabou sendo manipulado e levado a cometer atos terríveis, incluindo a morte de sua própria família. Consumido pela culpa e pela sede de vingança, enfrentou os deuses do Olimpo e acabou destruindo grande parte da mitologia grega. Anos depois, recomeçou sua vida nas terras nórdicas, onde, ao lado de seu filho Atreus, busca deixar seu passado para trás e aprender que a verdadeira força não está apenas em lutar, mas também em saber controlar a própria fúria.
+    </p>
+    <p class="info_biography">
+      Durante sua jornada pelos reinos nórdicos, Kratos enfrenta novos desafios enquanto tenta construir uma relação melhor com Atreus. Ao descobrir que seu filho está destinado a um futuro incerto, precisa ensiná-lo a sobreviver em um mundo repleto de deuses, criaturas mitológicas e perigos. Diferente de seu passado, Kratos agora luta não apenas pela própria sobrevivência, mas também para proteger aqueles que ama. Sua trajetória representa uma transformação profunda: de um guerreiro movido pela vingança para um pai que busca quebrar o ciclo de violência e construir um futuro diferente.
+    </p>
+
+    <!-- NOVA FUNCIONALIDADE 1: Gerador de Frases Icônicas -->
+    <div class="quote_box" id="quote-box">
+      <p class="quote_label">Sabedoria do Fantasma de Esparta</p>
+      <blockquote id="kratos-quote">"Não seja desculpa. Seja melhor."</blockquote>
+      <span class="quote_context" id="kratos-quote-context">— Kratos para Atreus (God of War, 2018)</span>
+      <button type="button" id="new-quote-btn" class="btn_acao">NOVA CITAÇÃO</button>
+    </div>
+
+    <!-- NOVA FUNCIONALIDADE 2: Arsenal de Kratos (Abas Interativas) -->
+    <div class="arsenal_section" id="arsenal-section">
+      <div class="titulo_card">
+        <p class="titulo">Arsenal de Guerra</p>
+        <p class="subtitulo">Selecione uma arma para inspecionar sua origem e elemento</p>
+      </div>
+
+      <div class="arsenal_tabs" role="tablist">
+        <button type="button" class="arsenal_tab active" data-weapon="leviathan">Machado Leviatã</button>
+        <button type="button" class="arsenal_tab" data-weapon="blades">Lâminas do Caos</button>
+        <button type="button" class="arsenal_tab" data-weapon="draupnir">Lança Draupnir</button>
+      </div>
+
+      <div class="arsenal_display" id="arsenal-display">
+        <div class="arsenal_header">
+          <h3 id="weapon-name">Machado Leviatã</h3>
+          <span class="weapon_badge" id="weapon-element">Elemento: Gelo</span>
+        </div>
+        <p id="weapon-desc">
+          Forjado pelos irmãos anões Brok e Sindri para Laufey (Faye), que o entregou a Kratos antes de partir. Pode ser arremessado e convocado de volta à mão a qualquer distância.
+        </p>
+        <div class="weapon_stats">
+          <span id="weapon-origin"><strong>Origem:</strong> Midgard / Nidavellir</span>
+          <span id="weapon-power"><strong>Especialidade:</strong> Controle de grupo e congelamento</span>
+        </div>
+      </div>
+    </div>
+    
+    <div class="cards_function">
+      <div class="card">
+        <div class="titulo_card">
+          <p class="titulo">Você Sabia?</p>
+          <p class="subtitulo">Conheça alguns fatos interessantes sobre o Fantasma de Esparta.</p>
+        </div>
+        <div class="curiosidades">
+          <p class="titulo">Curiosidades sobre Kratos</p>
+
+          <div class="curiosities_content" id="curiosities_content" hidden>
+            <div class="curiosity_item">
+              <span>01</span>
+              <div class="curiosity_info">
+                <h3>O Fantasma de Esparta</h3>
+                <p>Kratos recebeu esse apelido após sua pele ficar marcada pelas cinzas de sua família.</p>
+              </div>
+            </div>
+
+            <div class="bar_line"></div>
+
+            <div class="curiosity_item">
+              <span>02</span>
+              <div class="curiosity_info">
+                <h3>Duas mitologias</h3>
+                <p>Sua trajetória passa pela mitologia grega e, posteriormente, pela mitologia nórdica.</p>
+              </div>
+            </div>
+
+            <div class="bar_line"></div>
+
+            <div class="curiosity_item">
+              <span>03</span>
+              <div class="curiosity_info">
+                <h3>O machado Leviatã</h3>
+                <p>A arma foi criada pelos irmãos anões Brok e Sindri.</p>
+              </div>
+            </div>
+          </div>
+          
+          <button id="curiosities_toggle">
+            VER CURIOSIDADES
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-down preview-icon"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="video">
+        <p class="titulo">
+          Uma jornada além da vingança
+        </p>
+        <p class="subtitulo">
+          Descubra mais sobre a história de Kratos e sua jornada
+        </p>
+        <img
+          class="img_video"
+          src="./god-of-war.jpg"
+          alt="god-of-war.jpg"
+        >
+        <button>
+          <a
+            href="https://youtu.be/2keP8VK7kDc?si=4PWR17x9xftT-wU4"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-play preview-icon"><path d="M9 9.003a1 1 0 0 1 1.517-.859l4.997 2.997a1 1 0 0 1 0 1.718l-4.997 2.997A1 1 0 0 1 9 14.996z"/><circle cx="12" cy="12" r="10"/></svg>
+            ASSISTIR AO VÍDEO 
+          </a>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer_content">
+
+      <div class="footer_header">
+        <h2>Desenvolvido por</h2>
+        <p>Integrantes responsáveis pelo projeto</p>
+        <!-- NOVA FUNCIONALIDADE 3: Filtro de integrantes em tempo real -->
+        <input 
+          type="text" 
+          id="search-member" 
+          class="search_member_input" 
+          placeholder="Buscar integrante pelo nome..."
+          aria-label="Buscar integrante pelo nome"
+        >
+        <span id="member-count" class="member_count">Exibindo 8 de 8 integrantes</span>
+      </div>
+
+      <div class="integrantes" id="integrantes-list">
+        <div class="integrante">Weskley Kauã Silva Santos dos Reis</div>
+        <div class="integrante">Davi Calebe Almeida Silva</div>
+        <div class="integrante">Alex Santos Reis Filho</div>
+        <div class="integrante">Antonio Alexandre de Menezes Neto</div>
+        <div class="integrante">Layssa Crystyna Souza dos Santos</div>
+        <div class="integrante">Icaro Junior Santos Alves</div>
+        <div class="integrante">Max Silva Pereira</div>
+        <div class="integrante">Túlio Estevão Cavalcante dos Santos</div>
+      </div>
+
+      <div class="footer_bottom">
+        <p>Projeto acadêmico — God of War Ragnarök</p>
+        <span>© 2026 • Todos os direitos reservados</span>
+      </div>
+
+    </div>
+  </footer>
+
+</body>
+</html>
